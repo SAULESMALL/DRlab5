@@ -1,0 +1,32 @@
+<!-- Basic HTML structure -->
+<html>
+    <body>
+          <!-- Heading displayed at the top of the page -->
+        <h3>Hello World from index</h3>
+         <!-- Section demonstrating the GET method -->
+        <h2>Get Method</h2>
+         <!-- This form sends data to the /myname route using the GET method -->
+        <!-- The data will appear in the URL as query parameters -->
+        <!-- Example: /myname?firstname=John&lastname=Doe -->
+        <form action="/myname" method="GET">
+             <!-- Input field for first name -->
+    First name: <input type="text" name="firstname"><br>
+       <!-- Input field for last name -->
+    Last name: <input type="text" name="lastname"><br>
+     <!-- Submit button to send the form -->
+    <input type="submit" value="Submit">
+</form>
+     <!-- Section demonstrating the POST method -->
+<h2>Post Method</h2>
+  <!-- This form sends data to the same /myname route, but using POST -->
+        <!-- The data will NOT appear in the URL — it's sent in the request body -->
+<form action="/myname" method="POST">
+       <!-- Input field for first name -->
+    First name: <input type="text" name="firstname"><br>
+      <!-- Input field for last name -->
+    Last name: <input type="text" name="lastname"><br>
+     <!-- Submit button to send the form -->
+    <input type="submit" value="Submit">
+</form>
+    </body>
+</html>
